@@ -1,3 +1,10 @@
+## [4.5.17](https://github.com/Zebradil/cloudflare-dynamic-dns/compare/4.5.16...4.5.17) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update module mvdan.cc/sh/v3 to v3.15.0 ([#579](https://github.com/Zebradil/cloudflare-dynamic-dns/issues/579)) ([44143ca](https://github.com/Zebradil/cloudflare-dynamic-dns/commit/44143ca24448bd9c7fa7da165784024b7dd84232))
+
 ## [4.5.16](https://github.com/Zebradil/cloudflare-dynamic-dns/compare/4.5.15...4.5.16) (2026-11-26)
 
 
