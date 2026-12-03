@@ -3,7 +3,7 @@
   self,
 }:
 let
-  baseVersion = "4.5.17";
+  baseVersion = "4.5.18";
   commit = self.shortRev or self.dirtyShortRev or "unknown";
   version = "${baseVersion}-${commit}";
 in
@@ -11,7 +11,7 @@ pkgs.buildGoModule {
   inherit version;
   pname = "cloudflare-dynamic-dns";
   src = ./..;
-  vendorHash = "sha256-Pa8E5kFLNSittXEs2TDfnVCdhoHtqulArHDDFjX2/oc=";
+  vendorHash = "sha256-HYDyuhbapOuo7Q8tZqdgqGYCqak2Ln0xVvn3RI4YhD4=";
 
   env.CGO_ENABLED = 0;
   ldflags = [

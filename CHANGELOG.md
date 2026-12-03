@@ -1,3 +1,10 @@
+## [4.5.18](https://github.com/Zebradil/cloudflare-dynamic-dns/compare/4.5.17...4.5.18) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/cloudflare/cloudflare-go/v7 to v7.16.0 ([#580](https://github.com/Zebradil/cloudflare-dynamic-dns/issues/580)) ([c1850fb](https://github.com/Zebradil/cloudflare-dynamic-dns/commit/c1850fb9ebb5870229f291a7da39b49551ef8d16))
+
 ## [4.5.17](https://github.com/Zebradil/cloudflare-dynamic-dns/compare/4.5.16...4.5.17) (2026-12-01)
 
 
